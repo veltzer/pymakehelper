@@ -61,12 +61,12 @@ def symlink_install() -> None:
     for dirname, directories, files in file_gen(source_folder, recurse=ConfigSymlinkInstall.recurse):
         for file in files:
             source = os.path.join(dirname, file)
-            diff = source[len(source_folder) + 1:]
+            diff = source[len(source_folder) + 1 :]
             target = os.path.join(target_folder, diff)
             do_install(source, target)
         for directory in directories:
             source = os.path.abspath(os.path.join(dirname, directory))
-            diff = source[len(source_folder) + 1:]
+            diff = source[len(source_folder) + 1 :]
             target = os.path.join(target_folder, diff)
             if os.path.exists(target):
                 assert os.path.isdir(target)

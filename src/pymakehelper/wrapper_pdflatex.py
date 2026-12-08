@@ -76,7 +76,7 @@ def my_rename(old_filename: str, new_filename: str, *, check: bool) -> None:
 
 
 def run_wrapper_pdflatex() -> None:
-    """ main entry point """
+    """main entry point"""
     filename_input = ConfigPdflatex.input_file
     filename_output = ConfigPdflatex.output_file
     output_dir = os.path.dirname(filename_output)

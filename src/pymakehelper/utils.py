@@ -50,7 +50,7 @@ def get_logger() -> Logger:
 
 
 def do_real_install(source: str, target: str) -> None:
-    """ This does the real installation """
+    """This does the real installation"""
     logger = get_logger()
     if ConfigSymlinkInstall.unlink and os.path.islink(target):
         logger.info("unlinking [%s]", target)
@@ -93,7 +93,7 @@ def file_gen(root_folder: str, *, recurse: bool):
 
 
 def get_flags(filename: str) -> set[str]:
-    """ read the content of a file and get all the flags declared in it """
+    """read the content of a file and get all the flags declared in it"""
     flags = set()
     with open(filename, encoding="utf-8") as stream:
         for raw_line in stream:

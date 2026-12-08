@@ -2,7 +2,6 @@
 All configurations for pymakehelper
 """
 
-
 from pytconf import Config, ParamCreator
 
 
@@ -10,6 +9,7 @@ class ConfigVerbose(Config):
     """
     Parameters for verbosity
     """
+
     verbose = ParamCreator.create_bool(
         help_string="be verbose?",
         default=False,
@@ -20,6 +20,7 @@ class ConfigSymlinkInstall(Config):
     """
     Parameters for the symlink install tool
     """
+
     source_folder = ParamCreator.create_existing_folder(
         help_string="Which folder to install from?",
     )
@@ -56,6 +57,7 @@ class ConfigPdflatex(Config):
     """
     Parameters for pdflatex
     """
+
     input_file = ParamCreator.create_existing_file(
         help_string="input file",
     )
